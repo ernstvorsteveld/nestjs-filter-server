@@ -1,0 +1,1 @@
+export const FILTER_REPOSITORY = Symbol('FILTER_REPOSITORY');
